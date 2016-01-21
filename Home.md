@@ -1,4 +1,9 @@
-Running the code - 
+Data Processing -
+1. All CSVs can be stored at `data/csv/`. You can have a look at `RunDataParsing.m` and 'CombineTable.m' files for a basic structure of reading multiple CSVs and joining them into single table. Although, every dataset requires some specific processing steps that are not added to these scripts.  
+
+2. All .mat data files can be stored at `data/mat/`.
+
+Learning the model - 
 
 1. Get the data and split it into training and test. 
 
